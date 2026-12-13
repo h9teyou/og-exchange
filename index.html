@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OG Exchange — витрина кроссовок</title>
+  <meta name="description" content="OG Exchange — витрина кроссовок с быстрым заказом: выберите модель и размер, добавьте в корзину и оставьте контакты." />
+  <meta name="theme-color" content="#f3f4f6" />
+  <script>
+    (function () {
+      try {
+        var saved = window.localStorage.getItem("og-theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (error) {
+        /* ignore */
+      }
+    })();
+  </script>
+  <link rel="icon" href="assets/logo/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <nav class="header-nav" aria-label="Главное меню">
+          <button type="button" class="icon-btn" aria-label="Открыть меню">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path>
+            </svg>
+          </button>
+        </nav>
+
+        <a class="brand" href="#hero" aria-label="OG Exchange — на главную">
+          <img class="brand-logo brand-logo-light" src="assets/logo/og-logo.webp" alt="OG Exchange" width="805" height="527" draggable="false" />
+          <img class="brand-logo brand-logo-dark" src="assets/logo/og-logo-dark.webp" alt="" aria-hidden="true" width="805" height="527" draggable="false" />
+        </a>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn theme-toggle theme-toggle-header" aria-label="Включить тёмную тему" aria-pressed="false">
+            <span class="theme-ic theme-ic-sun">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+              </svg>
+            </span>
+            <span class="theme-ic theme-ic-moon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+              </svg>
+            </span>
+          </button>
+          <button type="button" class="icon-btn" aria-label="Поиск">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn bag-btn" id="bagBtn" aria-label="Корзина, 0 товаров">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+              <path d="M3.103 6.034h17.794"></path>
+              <path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path>
+            </svg>
+            <span class="cart-badge" id="cartBadge" hidden>0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="stage">
+      <svg class="ring" id="ring" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+
+      <div class="word-stack" id="wordStack" aria-hidden="true"></div>
+      <h1 class="sr-only" id="heroTitle">Jordan 1 Low, Inside Out — Black</h1>
+
+      <div class="card" id="card" tabindex="0" aria-label="Быстрый просмотр Jordan 1 Low" draggable="false">
+        <div class="quickview" id="quickview">
+          <div class="qv-head">
+            <div class="qv-thumb"><img id="qvThumb" src="assets/shoes/jordan-black.webp" alt="" width="48" height="48" draggable="false" /></div>
+            <div class="qv-info">
+              <p class="qv-tag">Новинка</p>
+              <p class="qv-name" id="qvName">Jordan 1 Low</p>
+              <p class="qv-color" id="qvColor">Inside Out — Black · EU 36-46</p>
+            </div>
+            <button type="button" class="qv-heart" id="qvHeart" aria-label="Добавить в избранное" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="qv-bottom">
+            <div>
+              <p class="qv-price">4500&nbsp;₽</p>
+              <p class="qv-returns">Бесплатный возврат</p>
+            </div>
+            <button type="button" class="qv-add" id="qvAdd">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                <path d="M3.103 6.034h17.794"></path>
+                <path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path>
+              </svg>
+              В корзину
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="shoe-shadow" aria-hidden="true"></div>
+
+      <div class="ruler" id="ruler" aria-hidden="true">
+        <div class="ruler-ticks" id="rulerTicks"></div>
+        <div class="ruler-labels" id="rulerLabels"></div>
+        <span class="ruler-size">US 9 · 28 cm</span>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-desc-wrap">
+          <p class="footer-desc" id="footerDesc"><a href="#">Jordan 1 Low.</a> Легендарный низкий силуэт из фактурной кожи с «вывернутой» многослойной конструкцией и винтажной подошвой.</p>
+        </div>
+
+        <div class="controls">
+          <button type="button" class="ctrl ctrl-play" id="playBtn" aria-label="Пауза" aria-pressed="true"></button>
+          <div class="ctrl-group">
+            <button type="button" class="ctrl" id="prevBtn" aria-label="Предыдущий кроссовок">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+            </button>
+            <span class="counter" id="counter" aria-live="polite">1 / 5</span>
+            <button type="button" class="ctrl" id="nextBtn" aria-label="Следующий кроссовок">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            </button>
+          </div>
+          <button type="button" class="ctrl theme-toggle theme-toggle-footer" aria-label="Включить тёмную тему" aria-pressed="false">
+            <span class="theme-ic theme-ic-sun">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+              </svg>
+            </span>
+            <span class="theme-ic theme-ic-moon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <div class="actions">
+          <a href="#order" class="btn-size" id="sizeBtn">Подобрать размер</a>
+          <button type="button" class="btn-shop" id="shopBtn">
+            <span id="shopLabel">Купить Jordan</span>
+            <span class="pill">4500&nbsp;₽</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+  <section class="order" id="order" aria-labelledby="orderTitle">
+    <div class="order-inner">
+      <div class="order-head">
+        <p class="order-kicker">Витрина OG Exchange</p>
+        <h2 class="order-title" id="orderTitle">Оформите заказ</h2>
+        <p class="order-sub">Выберите модель и размер, добавьте пару в корзину и оставьте контакты — мы свяжемся с вами для подтверждения заказа.</p>
+      </div>
+
+      <div class="order-grid">
+        <div class="catalog" id="catalog" aria-label="Каталог кроссовок"></div>
+
+        <aside class="order-panel" aria-label="Корзина и оформление">
+          <div class="panel-card cart-card" id="cartCard">
+            <div class="cart-head">
+              <h3 class="panel-title">Корзина</h3>
+              <span class="cart-count" id="cartCount">0</span>
+            </div>
+            <ul class="cart-list" id="cartList"></ul>
+            <p class="cart-empty" id="cartEmpty">Корзина пока пуста. Добавьте пару из каталога слева.</p>
+            <div class="cart-summary">
+              <span>Итого</span>
+              <strong class="cart-total" id="cartTotal">0&nbsp;₽</strong>
+            </div>
+          </div>
+
+          <form class="panel-card checkout" id="checkoutForm" novalidate>
+            <h3 class="panel-title">Данные для доставки</h3>
+
+            <div class="field" data-field="name">
+              <label for="orderName">Имя и фамилия</label>
+              <input class="input" id="orderName" name="name" type="text" autocomplete="name" placeholder="Александр Иванов" />
+              <span class="field-error">Укажите имя (минимум 2 символа)</span>
+            </div>
+
+            <div class="field" data-field="phone">
+              <label for="orderPhone">Телефон</label>
+              <input class="input" id="orderPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (999) 123-45-67" />
+              <span class="field-error">Введите номер телефона полностью</span>
+            </div>
+
+            <div class="field" data-field="city">
+              <label for="orderCity">Город</label>
+              <input class="input" id="orderCity" name="city" type="text" autocomplete="address-level2" placeholder="Москва" />
+              <span class="field-error">Укажите город</span>
+            </div>
+
+            <div class="field" data-field="address">
+              <label for="orderAddress">Адрес доставки</label>
+              <input class="input" id="orderAddress" name="address" type="text" autocomplete="street-address" placeholder="Улица, дом, квартира" />
+              <span class="field-error">Укажите улицу, дом и квартиру</span>
+            </div>
+
+            <div class="field" data-field="comment">
+              <label for="orderComment">Комментарий <span class="field-optional">— необязательно</span></label>
+              <textarea class="input" id="orderComment" name="comment" rows="2" placeholder="Удобное время доставки, пожелания"></textarea>
+            </div>
+
+            <button type="submit" class="checkout-submit" id="checkoutSubmit">Оформить заказ</button>
+            <p class="checkout-note">Демонстрационный макет: данные никуда не отправляются.</p>
+          </form>
+
+          <div class="order-success" id="orderSuccess" hidden>
+            <span class="success-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m4 12.5 5 5L20 6.5"></path>
+              </svg>
+            </span>
+            <h3>Заказ оформлен</h3>
+            <p>Спасибо! Номер заказа <strong id="orderNumber">OG-00000</strong>. Мы свяжемся с вами, чтобы подтвердить детали.</p>
+            <p class="success-note">Это визуальный макет — оплата и доставка не запускаются.</p>
+            <button type="button" class="btn-ghost" id="newOrderBtn">Оформить ещё один заказ</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
